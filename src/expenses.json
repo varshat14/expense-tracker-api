@@ -1,0 +1,23 @@
+[
+  {
+    "title": "string",
+    "amount": 1.0,
+    "category": "string",
+    "date": "2026-07-31",
+    "id": 1
+  },
+  {
+    "title": "Coffee",
+    "amount": 4.5,
+    "category": "Food",
+    "date": "2026-01-15",
+    "id": 2
+  },
+  {
+    "title": "Tea",
+    "amount": 4.5,
+    "category": "Food",
+    "date": "2026-01-15",
+    "id": 4
+  }
+]
